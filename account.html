@@ -1,4 +1,4 @@
- <!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -31,6 +31,7 @@
           <input class="border w-full border-primary border-r-0 py-3 pl-12 pr-3 rounded-l-md focus:outline-none" type="text" placeholder="Search" />
           <button class="bg-primary px-8 text-white rounded-r-md hover:bg-white hover:border hover:border-primary hover:text-primary">Search</button>
         </div>
+
         <!-- icons -->
         <div class="flex space-x-4">
           <a href="" class="text-gray-700 text-center hover:text-primary transition relative">
@@ -111,7 +112,7 @@
           <div class="flex space-x-6">
             <a class="text-gray-300 hover:text-white" href="index.html">Home</a>
             <a class="text-gray-300 hover:text-white" href="shop.html">Shop</a>
-            <a class="text-gray-300 hover:text-white" href="view.html">view</a>
+            <a class="text-gray-300 hover:text-white" href="about.html">Abous Us</a>
             <a class="text-gray-300 hover:text-white" href="contact.html">Contact Us</a>
           </div>
           <div class="space-x-6">
@@ -123,157 +124,175 @@
       </div>
     </nav>
     <!-- navbar end -->
-     <!-- breadcrumb -->
-    <div class="container py-4 flex items-center gap-3">
-      <a href="index.html" class="text-primary text-base">
-        <i class="fa-solid fa-house"></i>
+
+    <!-- breadcumb -->
+    <div class="container flex py-4 items-center gap-3">
+      <a class="text-primary text-base" href="index.html">
+        <i class="fa-solid fa-house"></i>        
       </a>
-      <span class="text-sm text-gray-400">
+      <span class="text-gray-400 text-sm">
         <i class="fa-solid fa-chevron-right"></i>
       </span>
-      <a href="shop.html" class="text-primary text-base font-medium">Shop</a>
-      <span class="text-sm text-gray-400">
-        <i class="fa-solid fa-chevron-right"></i>
-      </span>
-      <p class="text-gray-600 font-medium">My Account</p>
+      <p class="text-gray-600 font-medium capitalize">my account</p>
     </div>
-    <!-- breadcrumb end -->
-     <!-- account wrapper -->
-      <div class="container grid grid-cols-12 pt-4 pb-16 gap-6 items-start">
+    <!-- breadcumb end -->
+
+    <!-- account wrapper -->
+    <div class="container grid grid-cols-12 gap-6 pt-4 pb-16 items-start">
         <!-- sidebar -->
-         <div class="col-span-3 h-100">
-            <!-- account sidebar -->
+        <div class="col-span-3">
+            <!-- account info -->
             <div class="px-4 py-3 shadow flex items-center gap-4">
                 <div class="shrink-0">
-                    <img src="public/images/avatar.png" alt class="w-14 h-14 p-1 rounded-full object-cover">
+                    <img class="w-14 h-14 object-cover rounded-full" src="public/images/avatar.jpeg" alt="">
                 </div>
                 <div class="grow">
-                    <p class="text-gray-600">hello</p>
-                    <h4 class="text-gray-800 font-medium">ch</h4>
+                    <p class="text-gray-600">Hello,</p>
+                    <h4 class="text-gray-800">Ammar Ayyasy</h4>
                 </div>
-            </div> 
-            <!-- account sidebar end -->
-             <!-- sidebar links -->
-              <div class="mt-6 bg-white shadow rounded p-4 text-gray-600
-              divide-y divide-gray-200">
-              <!-- single link -->
-              <div class="pb-3 pl-8 space-y-1">
-                <a href="" class="relative text-primary block font-semibold capitalize transition">
-                    <span class="absolute-left-8 top-0 text-base">
-                            <i class="fa-regular fa-address-card"></i>
-                    </span>
-                    Manage Account
-                </a>
-                <a href="" class="relative text-primary text-gray-800 block hover:text-primary capitalize transition">
-                    Profile Info</a>
-                 <a href="" class="relative text-gray-800 block hover:text-primary capitalize transition">
-                    Manage Adress</a>
-                  <a href="" class="relative text-gray-800 block hover:text-primary capitalize transition">
-                    Chnage Password</a>
-              </div> 
-              <!-- single link end -->
-               <!-- single link -->
-                <div class="py-3 pl-8 space-y-1">
-                <a href="" class="relative text-gray-800 gover:text-primary block font-semibold capitalize transition">
-                    <span class="absolute-left-8 top-0 text-base">
-                        <i class="fa-regular fa-bag-shopping"></i>
-                    </span>
-                    My Order History
-                </a>
-                <a href="" class="relative text-gray-800 block hover:text-primary capitalize transition">
-                    My Returns</a>
-                 <a href="" class="relative text-gray-800 block hover:text-primary capitalize transition">
-                    My Cancellations</a>
-                  <a href="" class="relative text-gray-800 block hover:text-primary capitalize transition">
-                    My Reviews</a>
-              </div>
-              <!-- single link -->
-                <div class="py-3 pl-8 space-y-1">
-                <a href="" class="relative text-gray-800 gover:text-primary block font-semibold capitalize transition">
-                    <span class="absolute-left-8 top-0 text-base">
-                        <i class="fa-regular fa-credit-card"></i>
-                    </span>
-                    Payment Methods
-                </a>
-              </div> 
-              <!-- single link -->
-                <div class="py-3 pl-8 space-y-1">
-                <a href="" class="relative text-gray-800 gover:text-primary block font-semibold capitalize transition">
-                    <span class="absolute-left-8 top-0 text-base">
-                        <i class="fa-regular fa-heart"></i>
-                    </span>
-                   My Wishlist
-                </a>
-              </div> 
-              <div class="py-3 pl-8 space-y-1">
-                <a href="" class="relative text-gray-800 gover:text-primary block font-semibold capitalize transition">
-                    <span class="absolute-left-8 top-0 text-base">
-                        <i class="fa-regular fa-right-from-bracket"></i>
-                    </span>
-                   Log Out
-                </a>
-              </div> 
             </div>
-         </div> 
-         <!-- sidebar links end -->
-         <!-- sidebar end -->
-          <!-- profile -->
-           <div class="col-span-9 shadow rouned px-6 pt-5 pb-7">
-            <h4 class="text-lg font-medium capitalize">Profile Information</h4>
+            <!-- account info -->
+            <!-- sidebar links -->
+            <div class="bg-white shadow mt-6 p-4 rounded divide-y divide-gray-200 text-gray-600">
+                <!-- single link -->
+                <div class="pl-8 pb-3 space-y-1">
+                    <a href="account.html" class="relative block font-semibold text-primary capitalize">
+                        <span class="absolute -left-8 top- text-base">
+                            <i class="fa-regular fa-address-card"></i>
+                        </span>
+                        manage account
+                    </a>
+                    <a href="account.html" class="relative block text-primary capitalize transition">
+                        profile info
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        manage address
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        change password
+                    </a>
+                </div>
+                <!-- single link end -->
+                <!-- single link -->
+                <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize hover:text-primary transition">
+                        <span class="absolute -left-8 top- text-base">
+                            <i class="fa-regular fa-bag-shopping"></i>
+                        </span>
+                        my order history
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        my returns
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        my cancelation
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        my reviews
+                    </a>
+                </div>
+                <!-- single link end -->
+                <!-- single link -->
+                <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize hover:text-primary transition">
+                        <span class="absolute -left-8 top- text-base">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </span>
+                        payment methods
+                    </a>
+                    <a href="" class="relative block hover:text-primary capitalize transition">
+                        voucher
+                    </a>
+                </div>
+                <!-- single link end -->
+                <!-- single link -->
+                <div class="pl-8 py-3 space-y-1">
+                    <a href="wishlist.html" class="relative block font-semibold capitalize hover:text-primary transition">
+                        <span class="absolute -left-8 top- text-base">
+                            <i class="fa-regular fa-heart"></i>
+                        </span>
+                        my wishlist
+                    </a>
+                </div>
+                <!-- single link end -->
+                <!-- single link -->
+                <div class="pl-8 py-3 space-y-1">
+                    <a href="" class="relative block font-semibold capitalize hover:text-primary transition">
+                        <span class="absolute -left-8 top- text-base">
+                            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        </span>
+                        logout
+                    </a>
+                </div>
+                <!-- single link end -->
+            </div>
+            <!-- sidebar links -->
+        </div>
+        <!-- sidebar end -->
+        <!-- profile info -->
+        <div class="col-span-9 shadow px-6 pt-5 pb-7">
+            <h4 class="text-xl uppercase font-medium mb-5">profile information</h4>
             <div class="space-y-4">
                 <!-- form row -->
-                <div class="grid grid-cols-2">
+                <div class="grid grid-cols-2 gap-4">
                     <!-- single input -->
                     <div>
-                        <label for="" class="text-gray-600 mb-2 block">First Name</label>
-                        <input type="text" placeholder="Enter First Name..." class="input-box">
-                    </div> 
-                    <!-- single input end -->
-                      <!-- single input -->
+                        <label class="text-gray-600 block mb-3" for="">First name</label>
+                        <input class="input-box" type="text" placeholder="Enter first name" value="Ammar">
+                    </div>
+                    <!-- single input -->
+                    <!-- single input -->
                     <div>
-                        <label for="" class="text-gray-600 mb-2 block">Last Name</label>
-                        <input type="text" placeholder="Enter Last Name..." class="input-box">
-                    </div> 
-                    <!-- single input end -->
-                      <!-- single input -->
-                    <div>
-                        <label for="" class="text-gray-600 mb-2 block mt-4">Birthday</label>
-                        <input type="text" value="2009-01-20" class="input-box">
-                    </div> 
-                    <!-- single input end -->
-                      <!-- single input -->
-                    <div>
-                        <label for="" class="text-gray-600 mb-2 block mt-4">Gender</label>
-                        <select class="input-box" name="" id="">
-                          <option value="Male"selected >Male</option>
-                          <option value="Female" selected>Female</option>
-                        </select>
-                    </div> 
-                    <!-- single input end -->
-                      <!-- single input -->
-                   <div>
-                        <label for="" class="text-gray-600 mb-2 block mt-4">Email Adress</label>
-                        <input type="text" placeholder="Enter Email Address..." class="input-box" value="example@gmail.com">
-                    </div> 
-                    <!-- single input end -->
-                      <!-- single input -->
-                    <div>
-                        <label for="" class="text-gray-600 mb-2 block mt-4">Phone Number</label>
-                        <input type="text" placeholder="Enter Phone Number..." class="input-box">
-                    </div> 
-                    <!-- single input end -->
+                        <label class="text-gray-600 block mb-3" for="">Last name</label>
+                        <input class="input-box" type="text" placeholder="Enter last name" value="Ayyasy">
+                    </div>
+                    <!-- single input -->
                 </div>
                 <!-- form row end -->
-                 <div class="mt-6">
-                  <button class="bg-primary border border-primary px-4 py-3git 
-                  text-white font-medium rounded-md hover:bg-transparent hover:text-primary transition uppercase cursor-pointer">Save Changes
-                  </button>
-                 </div>
+                <!-- form row -->
+                <div class="grid grid-cols-2 gap-4">
+                    <!-- single input -->
+                    <div>
+                        <label class="text-gray-600 block mb-3" for="">Birthday</label>
+                        <input class="input-box" type="date" value="2003-08-31">
+                    </div>
+                    <!-- single input -->
+                    <!-- single input -->
+                    <div>
+                        <label class="text-gray-600 block mb-3" for="">Gender</label>
+                        <select class="input-box" name="" id="">
+                          <option value="">Male</option>
+                          <option value="" selected>Female</option>
+                        </select>
+                    </div>
+                    <!-- single input -->
+                </div>
+                <!-- form row end -->
+                <!-- form row -->
+                <div class="grid grid-cols-2 gap-4">
+                    <!-- single input -->
+                    <div>
+                        <label class="text-gray-600 block mb-3" for="">Email address</label>
+                        <input class="input-box" type="email" placeholder="Enter email address" value="ammarayyasy@idn.sch.id">
+                    </div>
+                    <!-- single input -->
+                    <!-- single input -->
+                    <div>
+                        <label class="text-gray-600 block mb-3" for="">Phone number</label>
+                        <input class="input-box" type="number" value="081399808859">
+                    </div>
+                    <!-- single input -->
+                </div>
+                <!-- form row end -->
+                <div class="mt-6">
+                  <button class="bg-primary border border-primary px-4 py-3 rounded text-white uppercase cursor-pointer hover:bg-transparent hover:text-primary">save changes</button>
+                </div>
             </div>
-        </div> 
-        <!-- profile end -->
-      </div>
-      <!-- account wrapper end -->
+        </div>
+        <!-- profile info end -->
+    </div>
+    <!-- account wrapper -->
+
     <!-- footer -->
     <footer class="pt-16 pb-12 bg-white border-t border-gray-200">
       <div class="container grid grid-cols-3 gap-8">
